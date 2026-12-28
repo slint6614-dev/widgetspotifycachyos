@@ -1,0 +1,13 @@
+{
+    "KPackageStructure": "Plasma/Applet",
+    "KPlugin": {
+        "Category": "Multimedia",
+        "Description": "Pochette de l'album en cours sur Spotify, avec les commandes au survol",
+        "Icon": "media-album-cover",
+        "Id": "pochette-spotify",
+        "License": "MIT",
+        "Name": "Pochette Spotify",
+        "Version": "1.1"
+    },
+    "X-Plasma-API-Minimum-Version": "6.0"
+}
