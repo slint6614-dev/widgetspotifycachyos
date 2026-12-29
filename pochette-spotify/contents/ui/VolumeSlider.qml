@@ -6,6 +6,10 @@ Item {
     id: slider
 
     required property real value
+    // Lues par les lecteurs d'écran.
+    readonly property real minimumValue: 0
+    readonly property real maximumValue: 1
+    readonly property real stepSize: 0.05
     readonly property alias pressed: mouse.pressed
 
     signal moved(real value)

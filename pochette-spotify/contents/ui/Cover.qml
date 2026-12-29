@@ -152,6 +152,14 @@ Item {
             }
         }
 
+        // Toutes les URL ont échoué (réseau coupé ?) : on recommence plus tard.
+        // shortcut: sans effet avec une seule URL, à revoir si Spotify quitte i.scdn.co.
+        Timer {
+            interval: 30000
+            running: loader.status === Image.Error && loader.attempt === loader.candidates.length - 1
+            onTriggered: loader.attempt = 0
+        }
+
         Image {
             id: image
 
